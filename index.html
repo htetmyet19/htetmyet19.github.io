@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Htet Myet — Software, ML &amp; AI Engineering Intern</title>
+  <meta name="description" content="Htet Myet — B.Tech CSE student at Graphic Era University building full-stack apps, systems in C++, and ML models.">
+  <meta property="og:title" content="Htet Myet — Software, ML &amp; AI Engineering Intern">
+  <meta property="og:description" content="Full-stack, systems & ML projects with live demos and tests.">
+  <meta property="og:image" content="assets/photo.png">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%2306070d'/><text x='50' y='66' font-size='52' text-anchor='middle' fill='%23c6f36b' font-family='Arial' font-weight='700'>HM</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+    <div class="grid"></div>
+  </div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#top" class="logo">HM<span>.</span></a>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#certs">Certs</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow reveal"><span class="dot"></span> Open to Software · ML · AI Engineering internships</p>
+        <h1 class="reveal">Hi, I'm <span class="grad">Htet Myet</span>.</h1>
+        <p class="typed-line reveal">I build <span id="typed" class="typed"></span><span class="caret">|</span></p>
+        <p class="lede reveal">Third-year B.Tech CSE (AI & ML) student at Graphic Era University. I ship tested, deployed software — from a 21-module manufacturing ERP to a Postgres-secured web app with 630 tests and a multithreaded C++ Windows tracker.</p>
+        <div class="cta-row reveal">
+          <a class="btn primary" href="#projects">See my work</a>
+          <a class="btn ghost" href="https://github.com/htetmyet19" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn ghost" href="assets/resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
+        </div>
+      </div>
+      <div class="hero-photo reveal">
+        <div class="ring"></div>
+        <img src="assets/photo.png" alt="Portrait of Htet Myet" width="307" height="410">
+        <div class="badge b-top">🧪 630 tests</div>
+        <div class="badge b-bot">⚡ C++17 · Python · SQL</div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats reveal">
+      <div><b data-count="4">0</b><span>major projects</span></div>
+      <div><b data-count="630">0</b><span>automated tests on one app</span></div>
+      <div><b data-count="21">0</b><span>modules in my ERP</span></div>
+      <div><b data-count="403">0</b><span>commits on one solo project</span></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2 class="section-title reveal"><span class="num">01</span> Selected projects</h2>
+
+      <article class="project tilt reveal" style="--accent:#38bdf8">
+        <div class="p-head">
+          <span class="p-tag">Full-stack · ERP · In progress</span>
+          <h3>PPMS — Printing &amp; Packaging ERP</h3>
+          <p class="p-sub">A make-to-order manufacturing ERP covering the whole factory workflow: quotation → job card → production floor → stock → delivery → invoice. Runs in English and Myanmar.</p>
+        </div>
+        <ul class="p-points">
+          <li><b>Modular monolith:</b> 21 backend modules on one transactional database, so a single business action (e.g. a delivery) updates stock, warehouse and finance together. Module boundaries are enforced automatically with dependency-cruiser.</li>
+          <li><b>Inventory as an append-only stock ledger</b> with lots, reservations and stock-takes — history is never overwritten.</li>
+          <li><b>Production-minded:</b> role-based access control with an audit log, a live floor board over Socket.io, background jobs on BullMQ, deployed with Docker Compose (PostgreSQL, Redis, Nginx).</li>
+        </ul>
+        <div class="p-metrics">
+          <div><b>21</b><span>backend modules</span></div><div><b>209</b><span>test files</span></div><div><b>403</b><span>commits, solo</span></div>
+        </div>
+        <div class="chips"><span>TypeScript</span><span>NestJS</span><span>React 19</span><span>PostgreSQL</span><span>Drizzle ORM</span><span>Socket.io</span><span>BullMQ</span><span>Docker</span></div>
+        <div class="p-links">
+          <span class="private-note">🔒 Private repository · code walkthrough available on request</span>
+        </div>
+      </article>
+
+      <article class="project tilt reveal" style="--accent:#c6f36b">
+        <div class="p-head">
+          <span class="p-tag">Full-stack · Live</span>
+          <h3>Calorie Tracker</h3>
+          <p class="p-sub">Snap a meal photo → get foods, calories and macros. Track weight, check-ins and progress photos.</p>
+        </div>
+        <ul class="p-points">
+          <li><b>Security in the database, not just the API:</b> Postgres Row Level Security — the API uses each user's own token, so the database itself refuses access to anyone else's data.</li>
+          <li><b>Tested at two layers:</b> 389 unit + 157 frontend + 84 integration tests against a real local Supabase, proving one user can't read another's meals.</li>
+          <li><b>Installable PWA</b> with Gemini vision for food recognition; private per-user photo buckets, photos auto-deleted after 90 days.</li>
+        </ul>
+        <div class="p-metrics">
+          <div><b>630</b><span>tests</span></div><div><b>114</b><span>commits, solo</span></div><div><b>Live</b><span>2–3 user trial</span></div>
+        </div>
+        <div class="chips"><span>FastAPI</span><span>Python 3.12</span><span>Supabase</span><span>PostgreSQL + RLS</span><span>Gemini</span><span>PWA</span><span>Vanilla JS</span></div>
+        <div class="p-links">
+          <a class="btn primary sm" href="https://calorie-tracker-indol-theta.vercel.app" target="_blank" rel="noopener">Live demo ↗</a>
+          <a class="btn ghost sm" href="https://github.com/htetmyet19/calorie-tracker" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </article>
+
+      <article class="project tilt reveal" style="--accent:#818cf8">
+        <div class="p-head">
+          <span class="p-tag">Systems · C++ · Team of 2</span>
+          <h3>FocusOs</h3>
+          <p class="p-sub">A Windows study tracker: records which app you're using, splits time into sessions, labels activity productive / distracting, and blocks distractions in Focus Mode.</p>
+        </div>
+        <ul class="p-points">
+          <li><b>Concurrency:</b> bounded-buffer producer/consumer (one mutex, two condition variables, back-pressure) — stress-tested with 4 producer threads × 20,000 items through an 8-slot buffer, nothing lost or duplicated.</li>
+          <li><b>OS internals:</b> per-process CPU % from <code>GetProcessTimes</code>, comparing time an app was in front of you with CPU time it was actually scheduled.</li>
+          <li><b>ML done carefully:</b> compared 5 classifiers for window titles with nested, grouped cross-validation so scores reflect sites the model has never seen.</li>
+          <li><b>My part:</b> backend, PostgreSQL schema & migration, process/CPU monitor, Focus Mode, the AI classifier and the packaged desktop app.</li>
+        </ul>
+        <div class="chips"><span>C++17</span><span>Win32 API</span><span>PostgreSQL</span><span>scikit-learn</span><span>Flask</span><span>Chart.js</span></div>
+        <div class="p-links">
+          <a class="btn ghost sm" href="https://github.com/htetmyet19/FocusOs" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </article>
+
+      <article class="project tilt reveal" style="--accent:#f472b6">
+        <div class="p-head">
+          <span class="p-tag">Machine Learning · NLP</span>
+          <h3>Fake News Detector</h3>
+          <p class="p-sub">Paste a news article, get a prediction: real or fake. A fine-tuned BERT model served through a Flask web app.</p>
+        </div>
+        <ul class="p-points">
+          <li><b>Model:</b> <code>bert-base-uncased</code> with a classification head, fine-tuned on ~39,000 de-duplicated, labelled articles.</li>
+          <li><b>Clean evaluation:</b> stratified 64 / 16 / 20 train / validation / test split; 7,818 test articles never seen in training.</li>
+          <li><b>Honest about limits:</b> documents dataset bias (2016–17 US politics) and plans precision/recall and cross-dataset tests.</li>
+        </ul>
+        <!-- TODO: add real test accuracy from evaluate.py here once measured -->
+        <div class="chips"><span>PyTorch</span><span>Hugging Face Transformers</span><span>BERT</span><span>Flask</span><span>Pandas</span></div>
+        <div class="p-links">
+          <a class="btn ghost sm" href="https://github.com/htetmyet19/fakenews_dectector" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </article>
+
+      <div class="more reveal">
+        <h4>Also built</h4>
+        <a href="https://github.com/htetmyet19/recommender" target="_blank" rel="noopener"><b>Two-Tower Movie Recommender</b><span>TensorFlow · MovieLens 100k · user/movie embeddings</span><i>↗</i></a>
+        <div class="more-row"><b>LLM Multi-Agent Pipelines</b><span>CrewAI · Llama 3.3 70B · Burmese news writer with a fact-checking editor agent; bilingual sales assistant</span><i></i></div>
+        <a href="https://github.com/htetmyet19/Smart_Emergency_Response_System" target="_blank" rel="noopener"><b>Smart Emergency Response</b><span>A* routing with live API data · DAA course project</span><i>↗</i></a>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2 class="section-title reveal"><span class="num">02</span> What I work with</h2>
+      <div class="skill-grid">
+        <div class="skill-card reveal"><h4>Languages</h4><div class="chips"><span>Python</span><span>TypeScript</span><span>C++17</span><span>JavaScript</span><span>SQL</span><span>Java</span></div></div>
+        <div class="skill-card reveal"><h4>Backend & Data</h4><div class="chips"><span>NestJS</span><span>FastAPI</span><span>React</span><span>PostgreSQL</span><span>Drizzle ORM</span><span>Supabase + RLS</span><span>Redis / BullMQ</span></div></div>
+        <div class="skill-card reveal"><h4>ML</h4><div class="chips"><span>PyTorch</span><span>TensorFlow</span><span>Transformers</span><span>scikit-learn</span><span>CrewAI agents</span><span>Pandas</span></div></div>
+        <div class="skill-card reveal"><h4>Engineering</h4><div class="chips"><span>Docker</span><span>pytest</span><span>Git & PR workflow</span><span>Vercel</span><span>AWS basics</span><span>Multithreading</span></div></div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certs" class="section">
+      <h2 class="section-title reveal"><span class="num">03</span> Certifications</h2>
+      <div class="cert-grid">
+        <div class="cert reveal"><span class="c-date">Oct 2026</span><h4>Deep Learning Specialization</h4><p>DeepLearning.AI · Coursera · 5 courses</p><em>CNNs, RNNs/LSTMs, Transformers, tuning, structuring ML projects</em></div>
+        <div class="cert reveal"><span class="c-date">Feb 2026</span><h4>Machine Learning Specialization</h4><p>DeepLearning.AI &amp; Stanford Online · 3 courses</p><em>Supervised &amp; unsupervised learning, recommender systems, RL</em></div>
+        <div class="cert reveal"><span class="c-date">Mar – Apr 2026</span><h4>AWS Skill Builder</h4><p>Amazon Web Services · course completions</p><em>Cloud Practitioner Essentials, Billing &amp; Cost Management</em></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <h2 class="section-title reveal"><span class="num">04</span> About</h2>
+      <div class="about-grid">
+        <p class="reveal">I'm a third-year B.Tech Computer Science & Engineering (AI & ML) student at <b>Graphic Era University</b>, Dehradun. I like taking a project past "it works on my machine" — writing the tests, locking down the data, packaging it so someone else can run it.</p>
+        <div class="timeline reveal">
+          <div><span>2024 – 2028</span><b>B.Tech CSE (AI & ML), Graphic Era University</b><em>Third year · expected 2028</em></div>
+          <div><span>Now</span><b>Looking for a Software, ML or AI Engineering internship</b><em>Full-stack · backend · ML · LLM agents</em></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact reveal">
+      <h2>Let's build something.</h2>
+      <p>I'm open to Software, ML and AI engineering internships. The fastest way to reach me:</p>
+      <div class="cta-row center">
+        <a class="btn primary" href="mailto:htetmyet62@gmail.com">Email me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/htet-myet-4a7046370" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn ghost" href="https://github.com/htetmyet19" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn ghost" href="assets/resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
+      </div>
+      <p class="msg-label">Or message me · +91 90840 62471</p>
+      <div class="cta-row center">
+        <a class="btn msg wa" href="https://wa.me/919084062471" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn msg tg" href="https://t.me/+919084062471" target="_blank" rel="noopener">Telegram</a>
+        <a class="btn msg vb" href="viber://chat?number=%2B919084062471">Viber</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>Designed & built by Htet Myet · Hand-written HTML, CSS & JS · <span id="year"></span></footer>
+  <script src="main.js"></script>
+</body>
+</html>
