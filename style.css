@@ -129,6 +129,9 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:13px}
 .btn.msg:hover{transform:translateY(-2px);border-color:var(--c);box-shadow:0 8px 24px -10px var(--c)}
 .wa{--c:#25d366}.tg{--c:#29a9eb}.vb{--c:#7360f2}
 
+.cert .verify{display:inline-block;margin-top:14px;font:600 13px Inter;color:var(--lime)}
+a.cert{display:block}
+
 /* reveal */
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
 .reveal.in{opacity:1;transform:none}
